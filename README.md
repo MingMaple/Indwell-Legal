@@ -4,7 +4,7 @@
 
 ## 文件
 
-- [LICENSE](LICENSE) — 《Indwell 专有许可协议》v1.0（2026-12-20）
+- [LICENSE](LICENSE) — 《Indwell 专有许可协议》v1.1（2026-12-20）
 - [PUBLIC_FILES.md](PUBLIC_FILES.md) — 本仓库允许公开的文件白名单
 
 ## 身份与权属
